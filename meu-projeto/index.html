@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação Técnica JavaScript</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+  </body>
+<body>
+
+    <nav id="navbar">
+        <header>Documentação JavaScript</header>
+
+        <a class="nav-link" href="#Introducao_ao_JavaScript">Introducao ao JavaScript</a>
+        <a class="nav-link" href="#Variaveis_e_Tipos">Variaveis e Tipos</a>
+        <a class="nav-link" href="#Estruturas_de_Controle">Estruturas de Controle</a>
+        <a class="nav-link" href="#Funcoes">Funcoes</a>
+        <a class="nav-link" href="#DOM_e_Eventos">DOM e Eventos</a>
+    </nav>
+
+    <main id="main-doc">
+
+        <section class="main-section" id="Introducao_ao_JavaScript">
+            <header>Introducao ao JavaScript</header>
+
+            <p>JavaScript é uma linguagem de programação utilizada para tornar páginas web interativas.</p>
+            <p>Ela é executada diretamente no navegador e também pode ser utilizada no servidor.</p>
+
+            <code>console.log("Olá Mundo");</code>
+
+            <ul>
+                <li>Linguagem interpretada</li>
+                <li>Orientada a objetos</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Variaveis_e_Tipos">
+            <header>Variaveis e Tipos</header>
+
+            <p>Variáveis armazenam informações que podem ser utilizadas durante a execução do programa.</p>
+            <p>Os principais tipos são string, number, boolean, null e undefined.</p>
+
+            <code>let nome = "Luiz";</code>
+            <code>const idade = 25;</code>
+
+            <ul>
+                <li>let</li>
+                <li>const</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Estruturas_de_Controle">
+            <header>Estruturas de Controle</header>
+
+            <p>Estruturas de controle permitem tomar decisões e repetir ações.</p>
+            <p>Os comandos mais comuns são if, else, switch, for e while.</p>
+
+            <code>
+if(idade >= 18){
+    console.log("Maior de idade");
+}
+            </code>
+
+            <ul>
+                <li>if e else</li>
+                <li>for</li>
+                <li>while</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Funcoes">
+            <header>Funcoes</header>
+
+            <p>Funções agrupam instruções reutilizáveis em um único bloco.</p>
+            <p>Elas ajudam a organizar e reutilizar o código.</p>
+
+            <code>
+function somar(a,b){
+   return a+b;
+}
+            </code>
+
+            <ul>
+                <li>Parâmetros</li>
+                <li>Retorno</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="DOM_e_Eventos">
+            <header>DOM e Eventos</header>
+
+            <p>O DOM representa a estrutura da página HTML em forma de objetos.</p>
+            <p>Eventos permitem responder às ações do usuário.</p>
+
+            <code>
+document.getElementById("btn");
+            </code>
+
+            <code>
+botao.addEventListener("click", clicar);
+            </code>
+
+            <ul>
+                <li>click</li>
+                <li>mouseover</li>
+                <li>keydown</li>
+            </ul>
+        </section>
+
+    </main>
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
